@@ -5,6 +5,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 DesktopPluginComponent {
     id: root
@@ -483,7 +484,7 @@ DesktopPluginComponent {
             spacing: Theme.spacingS
             visible: !root.available
 
-            DankIcon {
+            DIcon {
                 name: "cloud_off"
                 size: Math.round(Math.min(root.width, root.height) * 0.25)
                 color: Theme.surfaceVariantText
